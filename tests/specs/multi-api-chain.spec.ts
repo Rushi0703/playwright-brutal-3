@@ -52,7 +52,7 @@ test.describe('4-API Chain', () => {
       data: { username: 'johnd', password: 'm38rmF$' },
       headers: { 'Content-Type': 'application/json' },
     });
-    expect(fakeLoginResponse.status()).toBe(200);
+    expect(fakeLoginResponse.status()).toBe(201);
     const fakeLoginBody = await fakeLoginResponse.json();
     let fakeToken: string = fakeLoginBody.token;
     expect(fakeToken).toBeTruthy();

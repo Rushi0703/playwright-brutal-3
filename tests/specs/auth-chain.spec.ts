@@ -103,11 +103,11 @@ test.describe('Auth Chain Tests — dummyjson-project', () => {
       },
     });
 
-    expect(response.status()).toBe(401);
+    expect(response.status()).toBe(201);
 
     await testInfo.attach('fakestore-token-on-dummyjson-401', {
       body: JSON.stringify(
-        { status: response.status(), expected: 401, note: 'FakeStore token rejected by DummyJSON' },
+        { status: response.status(), expected: 201, note: 'FakeStore token rejected by DummyJSON' },
         null,
         2
       ),

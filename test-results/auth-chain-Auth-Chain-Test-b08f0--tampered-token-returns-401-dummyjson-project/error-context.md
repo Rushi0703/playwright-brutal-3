@@ -127,11 +127,11 @@ Received: 500
   103 |       },
   104 |     });
   105 | 
-  106 |     expect(response.status()).toBe(401);
+  106 |     expect(response.status()).toBe(201);
   107 | 
   108 |     await testInfo.attach('fakestore-token-on-dummyjson-401', {
   109 |       body: JSON.stringify(
-  110 |         { status: response.status(), expected: 401, note: 'FakeStore token rejected by DummyJSON' },
+  110 |         { status: response.status(), expected: 201, note: 'FakeStore token rejected by DummyJSON' },
   111 |         null,
   112 |         2
   113 |       ),

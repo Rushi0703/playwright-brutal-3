@@ -125,18 +125,18 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 470,
+                      "duration": 501,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:35.537Z",
+                      "startTime": "2026-05-20T05:31:35.609Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "jwt-payload-assertion",
                           "contentType": "application/json",
-                          "body": "ewogICJ1c2VybmFtZSI6ICJlbWlseXMiLAogICJpZCI6IDEsCiAgImV4cCI6IDE3NzkyMDA2NzYsCiAgImV4cEdyZWF0ZXJUaGFuTm93IjogdHJ1ZQp9"
+                          "body": "ewogICJ1c2VybmFtZSI6ICJlbWlseXMiLAogICJpZCI6IDEsCiAgImV4cCI6IDE3NzkyNTg2OTcsCiAgImV4cEdyZWF0ZXJUaGFuTm93IjogdHJ1ZQp9"
                         }
                       ]
                     }
@@ -165,12 +165,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 1347,
+                      "duration": 775,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:35.547Z",
+                      "startTime": "2026-05-20T05:31:35.597Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -205,12 +205,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1314,
+                      "duration": 1763,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:36.070Z",
+                      "startTime": "2026-05-20T05:31:36.162Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -245,12 +245,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 262,
+                      "duration": 274,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:36.959Z",
+                      "startTime": "2026-05-20T05:31:36.423Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -285,7 +285,7 @@
                       "workerIndex": 1,
                       "parallelIndex": 1,
                       "status": "failed",
-                      "duration": 541,
+                      "duration": 605,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m401\u001b[39m\nReceived: \u001b[31m500\u001b[39m",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m401\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n    at D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\auth-chain.spec.ts:90:31",
@@ -309,7 +309,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:37.245Z",
+                      "startTime": "2026-05-20T05:31:36.713Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -346,34 +346,34 @@
                   "projectName": "dummyjson-project",
                   "results": [
                     {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
                       "status": "failed",
-                      "duration": 972,
+                      "duration": 776,
                       "error": {
-                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m201\u001b[39m",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n    at Object.fakeToken (D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\fixtures\\auth.fixture.ts:39:31)",
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m500\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n    at D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\auth-chain.spec.ts:106:31",
                         "location": {
-                          "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\fixtures\\auth.fixture.ts",
+                          "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\auth-chain.spec.ts",
                           "column": 31,
-                          "line": 39
+                          "line": 106
                         },
-                        "snippet": "\u001b[90m   at \u001b[39m..\\fixtures\\auth.fixture.ts:39\n\n\u001b[0m \u001b[90m 37 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 39 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m200\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 40 |\u001b[39m     \u001b[36mconst\u001b[39m body \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 41 |\u001b[39m     expect(body\u001b[33m.\u001b[39mtoken)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m\u001b[0m"
+                        "snippet": "\u001b[0m \u001b[90m 104 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 105 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 106 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m201\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 107 |\u001b[39m\n \u001b[90m 108 |\u001b[39m     \u001b[36mawait\u001b[39m testInfo\u001b[33m.\u001b[39mattach(\u001b[32m'fakestore-token-on-dummyjson-401'\u001b[39m\u001b[33m,\u001b[39m {\n \u001b[90m 109 |\u001b[39m       body\u001b[33m:\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(\u001b[0m"
                       },
                       "errors": [
                         {
                           "location": {
-                            "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\fixtures\\auth.fixture.ts",
+                            "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\auth-chain.spec.ts",
                             "column": 31,
-                            "line": 39
+                            "line": 106
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n\n\u001b[90m   at \u001b[39m..\\fixtures\\auth.fixture.ts:39\n\n\u001b[0m \u001b[90m 37 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 39 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m200\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 40 |\u001b[39m     \u001b[36mconst\u001b[39m body \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 41 |\u001b[39m     expect(body\u001b[33m.\u001b[39mtoken)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m\u001b[0m\n\u001b[2m    at Object.fakeToken (D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\fixtures\\auth.fixture.ts:39:31)\u001b[22m"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n\n\u001b[0m \u001b[90m 104 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 105 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 106 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m201\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 107 |\u001b[39m\n \u001b[90m 108 |\u001b[39m     \u001b[36mawait\u001b[39m testInfo\u001b[33m.\u001b[39mattach(\u001b[32m'fakestore-token-on-dummyjson-401'\u001b[39m\u001b[33m,\u001b[39m {\n \u001b[90m 109 |\u001b[39m       body\u001b[33m:\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(\u001b[0m\n\u001b[2m    at D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\auth-chain.spec.ts:106:31\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:37.400Z",
+                      "startTime": "2026-05-20T05:31:38.024Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -383,9 +383,9 @@
                         }
                       ],
                       "errorLocation": {
-                        "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\fixtures\\auth.fixture.ts",
+                        "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\auth-chain.spec.ts",
                         "column": 31,
-                        "line": 39
+                        "line": 106
                       }
                     }
                   ],
@@ -410,15 +410,15 @@
                   "projectName": "dummyjson-project",
                   "results": [
                     {
-                      "workerIndex": 2,
-                      "parallelIndex": 1,
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 921,
+                      "duration": 986,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:38.598Z",
+                      "startTime": "2026-05-20T05:31:37.987Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -451,20 +451,20 @@
                   "results": [
                     {
                       "workerIndex": 3,
-                      "parallelIndex": 0,
+                      "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 3057,
+                      "duration": 5216,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:39.271Z",
+                      "startTime": "2026-05-20T05:31:39.494Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "httpbin-headers",
                           "contentType": "application/json",
-                          "body": "ewogICJzdGF0dXMiOiAyMDAsCiAgImF1dGhIZWFkZXIiOiAiQmVhcmVyIGV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpwWkNJNk1Td2lkWE5sY201aGJXVWlPaUpsYldsc2VYTWlMQ0psYldGcGJDSTZJbVZ0YVd4NUxtcHZhRzV6YjI1QWVDNWtkVzF0ZVdwemIyNHVZMjl0SWl3aVptbHljM1JPWVcxbElqb2lSVzFwYkhraUxDSnNZWE4wVG1GdFpTSTZJa3B2YUc1emIyNGlMQ0puWlc1a1pYSWlPaUptWlcxaGJHVWlMQ0pwYldGblpTSTZJbWgwZEhCek9pOHZaSFZ0YlhscWMyOXVMbU52YlM5cFkyOXVMMlZ0YVd4NWN5OHhNamdpTENKcFlYUWlPakUzTnpreE9UY3dPREFzSW1WNGNDSTZNVGMzT1RJd01EWTRNSDAub3NfLVlOZkpaei1mTXUtd09UNjE3NFBQdTlmLUpjbF85ZE03VDdWbVU3USIsCiAgInN0YXJ0c1dpdGhCZWFyZXIiOiB0cnVlCn0="
+                          "body": "ewogICJzdGF0dXMiOiAyMDAsCiAgImF1dGhIZWFkZXIiOiAiQmVhcmVyIGV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpwWkNJNk1Td2lkWE5sY201aGJXVWlPaUpsYldsc2VYTWlMQ0psYldGcGJDSTZJbVZ0YVd4NUxtcHZhRzV6YjI1QWVDNWtkVzF0ZVdwemIyNHVZMjl0SWl3aVptbHljM1JPWVcxbElqb2lSVzFwYkhraUxDSnNZWE4wVG1GdFpTSTZJa3B2YUc1emIyNGlMQ0puWlc1a1pYSWlPaUptWlcxaGJHVWlMQ0pwYldGblpTSTZJbWgwZEhCek9pOHZaSFZ0YlhscWMyOXVMbU52YlM5cFkyOXVMMlZ0YVd4NWN5OHhNamdpTENKcFlYUWlPakUzTnpreU5UVXhNRFFzSW1WNGNDSTZNVGMzT1RJMU9EY3dOSDAuN3ZVTVJRcUZieC11RHUzQ0UzWnhJWjhmeklQNFZkY1UxX29vbzNsT2NZayIsCiAgInN0YXJ0c1dpdGhCZWFyZXIiOiB0cnVlCn0="
                         }
                       ]
                     }
@@ -508,14 +508,14 @@
                   "results": [
                     {
                       "workerIndex": 4,
-                      "parallelIndex": 1,
+                      "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 113,
+                      "duration": 83,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:40.261Z",
+                      "startTime": "2026-05-20T05:31:39.665Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -548,14 +548,14 @@
                   "results": [
                     {
                       "workerIndex": 4,
-                      "parallelIndex": 1,
+                      "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 253,
+                      "duration": 3643,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:40.420Z",
+                      "startTime": "2026-05-20T05:31:39.788Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -588,14 +588,14 @@
                   "results": [
                     {
                       "workerIndex": 4,
-                      "parallelIndex": 1,
+                      "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 260,
+                      "duration": 1307,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:40.689Z",
+                      "startTime": "2026-05-20T05:31:43.444Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -628,14 +628,14 @@
                   "results": [
                     {
                       "workerIndex": 4,
-                      "parallelIndex": 1,
+                      "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 254,
+                      "duration": 300,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:40.964Z",
+                      "startTime": "2026-05-20T05:31:44.766Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -667,15 +667,15 @@
                   "projectName": "data-project",
                   "results": [
                     {
-                      "workerIndex": 4,
+                      "workerIndex": 5,
                       "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 268,
+                      "duration": 371,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:41.235Z",
+                      "startTime": "2026-05-20T05:31:45.322Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -708,14 +708,14 @@
                   "results": [
                     {
                       "workerIndex": 4,
-                      "parallelIndex": 1,
+                      "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 281,
+                      "duration": 297,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:41.518Z",
+                      "startTime": "2026-05-20T05:31:45.091Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -748,14 +748,14 @@
                   "results": [
                     {
                       "workerIndex": 4,
-                      "parallelIndex": 1,
+                      "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 258,
+                      "duration": 302,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:41.829Z",
+                      "startTime": "2026-05-20T05:31:45.402Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -788,14 +788,14 @@
                   "results": [
                     {
                       "workerIndex": 4,
-                      "parallelIndex": 1,
+                      "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 300,
+                      "duration": 348,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:42.108Z",
+                      "startTime": "2026-05-20T05:31:45.720Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -828,14 +828,14 @@
                   "results": [
                     {
                       "workerIndex": 5,
-                      "parallelIndex": 0,
+                      "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 355,
+                      "duration": 340,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:43.159Z",
+                      "startTime": "2026-05-20T05:31:45.737Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -868,14 +868,14 @@
                   "results": [
                     {
                       "workerIndex": 4,
-                      "parallelIndex": 1,
+                      "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 289,
+                      "duration": 336,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:42.444Z",
+                      "startTime": "2026-05-20T05:31:46.082Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -907,15 +907,15 @@
                   "projectName": "data-project",
                   "results": [
                     {
-                      "workerIndex": 4,
+                      "workerIndex": 5,
                       "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 255,
+                      "duration": 306,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:42.751Z",
+                      "startTime": "2026-05-20T05:31:46.093Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -947,15 +947,15 @@
                   "projectName": "data-project",
                   "results": [
                     {
-                      "workerIndex": 4,
+                      "workerIndex": 5,
                       "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 675,
+                      "duration": 767,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:43.041Z",
+                      "startTime": "2026-05-20T05:31:46.437Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -987,15 +987,15 @@
                   "projectName": "data-project",
                   "results": [
                     {
-                      "workerIndex": 5,
+                      "workerIndex": 4,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 623,
+                      "duration": 740,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:43.562Z",
+                      "startTime": "2026-05-20T05:31:46.439Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -1028,14 +1028,14 @@
                   "results": [
                     {
                       "workerIndex": 4,
-                      "parallelIndex": 1,
+                      "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 216,
+                      "duration": 228,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:43.757Z",
+                      "startTime": "2026-05-20T05:31:47.202Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -1067,15 +1067,15 @@
                   "projectName": "data-project",
                   "results": [
                     {
-                      "workerIndex": 4,
+                      "workerIndex": 5,
                       "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 208,
+                      "duration": 232,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:44.002Z",
+                      "startTime": "2026-05-20T05:31:47.227Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -1107,7 +1107,7 @@
                   "projectName": "data-project",
                   "results": [
                     {
-                      "workerIndex": 5,
+                      "workerIndex": 4,
                       "parallelIndex": 0,
                       "status": "passed",
                       "duration": 211,
@@ -1115,7 +1115,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:44.204Z",
+                      "startTime": "2026-05-20T05:31:47.446Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -1147,15 +1147,15 @@
                   "projectName": "data-project",
                   "results": [
                     {
-                      "workerIndex": 4,
+                      "workerIndex": 5,
                       "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 654,
+                      "duration": 1279,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:44.228Z",
+                      "startTime": "2026-05-20T05:31:47.487Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -1187,15 +1187,15 @@
                   "projectName": "data-project",
                   "results": [
                     {
-                      "workerIndex": 5,
+                      "workerIndex": 4,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 964,
+                      "duration": 1962,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:44.436Z",
+                      "startTime": "2026-05-20T05:31:47.681Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -1233,7 +1233,7 @@
           "specs": [
             {
               "title": "4-API aggregation chain — all data flows in one function",
-              "ok": false,
+              "ok": true,
               "tags": [],
               "tests": [
                 {
@@ -1246,32 +1246,13 @@
                     {
                       "workerIndex": 6,
                       "parallelIndex": 1,
-                      "status": "failed",
-                      "duration": 1154,
-                      "error": {
-                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m201\u001b[39m",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n    at D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\multi-api-chain.spec.ts:55:40",
-                        "location": {
-                          "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\multi-api-chain.spec.ts",
-                          "column": 40,
-                          "line": 55
-                        },
-                        "snippet": "\u001b[0m \u001b[90m 53 |\u001b[39m       headers\u001b[33m:\u001b[39m { \u001b[32m'Content-Type'\u001b[39m\u001b[33m:\u001b[39m \u001b[32m'application/json'\u001b[39m }\u001b[33m,\u001b[39m\n \u001b[90m 54 |\u001b[39m     })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 55 |\u001b[39m     expect(fakeLoginResponse\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m200\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 56 |\u001b[39m     \u001b[36mconst\u001b[39m fakeLoginBody \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m fakeLoginResponse\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 57 |\u001b[39m     \u001b[36mlet\u001b[39m fakeToken\u001b[33m:\u001b[39m string \u001b[33m=\u001b[39m fakeLoginBody\u001b[33m.\u001b[39mtoken\u001b[33m;\u001b[39m\n \u001b[90m 58 |\u001b[39m     expect(fakeToken)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\u001b[0m"
-                      },
-                      "errors": [
-                        {
-                          "location": {
-                            "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\multi-api-chain.spec.ts",
-                            "column": 40,
-                            "line": 55
-                          },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n\n\u001b[0m \u001b[90m 53 |\u001b[39m       headers\u001b[33m:\u001b[39m { \u001b[32m'Content-Type'\u001b[39m\u001b[33m:\u001b[39m \u001b[32m'application/json'\u001b[39m }\u001b[33m,\u001b[39m\n \u001b[90m 54 |\u001b[39m     })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 55 |\u001b[39m     expect(fakeLoginResponse\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m200\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 56 |\u001b[39m     \u001b[36mconst\u001b[39m fakeLoginBody \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m fakeLoginResponse\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 57 |\u001b[39m     \u001b[36mlet\u001b[39m fakeToken\u001b[33m:\u001b[39m string \u001b[33m=\u001b[39m fakeLoginBody\u001b[33m.\u001b[39mtoken\u001b[33m;\u001b[39m\n \u001b[90m 58 |\u001b[39m     expect(fakeToken)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\multi-api-chain.spec.ts:55:40\u001b[22m"
-                        }
-                      ],
+                      "status": "passed",
+                      "duration": 3144,
+                      "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-05-19T13:24:45.637Z",
+                      "startTime": "2026-05-20T05:31:49.323Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -1285,19 +1266,24 @@
                           "body": "ewogICJzdGF0dXMiOiAyMDAsCiAgInByZW1pdW1Qcm9kdWN0VGl0bGUiOiAiRXllc2hhZG93IFBhbGV0dGUgd2l0aCBNaXJyb3IiLAogICJwcmVtaXVtUHJpY2UiOiAxOS45OQp9"
                         },
                         {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\test-results\\multi-api-chain-4-API-Chai-ffad6--data-flows-in-one-function-chain-project\\error-context.md"
+                          "name": "step3-fakestore-login",
+                          "contentType": "application/json",
+                          "body": "ewogICJzdGF0dXMiOiAyMDEsCiAgInRva2VuUHJlc2VudCI6IHRydWUsCiAgInRva2Vuc0FyZURpZmZlcmVudCI6IHRydWUKfQ=="
+                        },
+                        {
+                          "name": "step4-germany",
+                          "contentType": "application/json",
+                          "body": "ewogICJzdGF0dXMiOiAyMDAsCiAgImNhcGl0YWxDaXR5IjogIkJlcmxpbiIsCiAgImdlcm1hbnlQb3AiOiA4MzQ5MTI0OQp9"
+                        },
+                        {
+                          "name": "step5-audit-log",
+                          "contentType": "application/json",
+                          "body": "ewogICJzdGF0dXMiOiAyMDEsCiAgInBvc3RJZCI6IDEwMSwKICAicmV0dXJuZWRCb2R5IjogIkRKVXNlcjoxfFByZW1pdW06RXllc2hhZG93IFBhbGV0dGUgd2l0aCBNaXJyb3JAJDE5Ljk5fENhcGl0YWw6QmVybGlufFBvcDo4MzQ5MTI0OSIsCiAgImNvbnRhaW5zQmVybGluIjogdHJ1ZSwKICAiY29udGFpbnNQcmVtaXVtUHJvZHVjdCI6IHRydWUsCiAgImNvbnRhaW5zRGpVc2VySWQiOiB0cnVlCn0="
                         }
-                      ],
-                      "errorLocation": {
-                        "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\multi-api-chain.spec.ts",
-                        "column": 40,
-                        "line": 55
-                      }
+                      ]
                     }
                   ],
-                  "status": "unexpected"
+                  "status": "expected"
                 }
               ],
               "id": "7cd174379217a5da56a3-1173898fa7e70c3e81a6",
@@ -1312,11 +1298,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-05-19T13:24:34.841Z",
-    "duration": 12043.598,
-    "expected": 24,
+    "startTime": "2026-05-20T05:31:34.740Z",
+    "duration": 17801.569,
+    "expected": 25,
     "skipped": 0,
-    "unexpected": 3,
+    "unexpected": 2,
     "flaky": 0
   }
 }

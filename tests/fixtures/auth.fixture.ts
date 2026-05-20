@@ -36,7 +36,7 @@ export const test = base.extend<AuthFixtures>({
       },
     });
 
-    expect(response.status()).toBe(200);
+   expect([200, 201]).toContain(response.status());
     const body = await response.json();
     expect(body.token).toBeTruthy();
 
