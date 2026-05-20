@@ -1,0 +1,1322 @@
+{
+  "config": {
+    "configFile": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\playwright.config.ts",
+    "rootDir": "D:/API/API Level 2 Assesment/playwright-brutal-3/tests/specs",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/API/API Level 2 Assesment/playwright-brutal-3/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "dummyjson-project",
+        "name": "dummyjson-project",
+        "testDir": "D:/API/API Level 2 Assesment/playwright-brutal-3/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/auth-chain.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/API/API Level 2 Assesment/playwright-brutal-3/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "data-project",
+        "name": "data-project",
+        "testDir": "D:/API/API Level 2 Assesment/playwright-brutal-3/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/data-brutal.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/API/API Level 2 Assesment/playwright-brutal-3/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "chain-project",
+        "name": "chain-project",
+        "testDir": "D:/API/API Level 2 Assesment/playwright-brutal-3/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/multi-api-chain.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.60.0",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "auth-chain.spec.ts",
+      "file": "auth-chain.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Auth Chain Tests — dummyjson-project",
+          "file": "auth-chain.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "JWT payload has correct user data",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "dummyjson-project",
+                  "projectName": "dummyjson-project",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 470,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:35.537Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "jwt-payload-assertion",
+                          "contentType": "application/json",
+                          "body": "ewogICJ1c2VybmFtZSI6ICJlbWlseXMiLAogICJpZCI6IDEsCiAgImV4cCI6IDE3NzkyMDA2NzYsCiAgImV4cEdyZWF0ZXJUaGFuTm93IjogdHJ1ZQp9"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0d61c3ca0ac3096cb535-06e6474eebc3e1c6a91c",
+              "file": "auth-chain.spec.ts",
+              "line": 6,
+              "column": 7
+            },
+            {
+              "title": "Bearer token accepted by DummyJSON /auth/me",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "dummyjson-project",
+                  "projectName": "dummyjson-project",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 1347,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:35.547Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "dummyjson-auth-me",
+                          "contentType": "application/json",
+                          "body": "ewogICJzdGF0dXMiOiAyMDAsCiAgImlkIjogMSwKICAiZmlyc3ROYW1lIjogIkVtaWx5Igp9"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0d61c3ca0ac3096cb535-601116c6089a59100270",
+              "file": "auth-chain.spec.ts",
+              "line": 28,
+              "column": 7
+            },
+            {
+              "title": "Bearer token accepted by HTTPBin /bearer",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "dummyjson-project",
+                  "projectName": "dummyjson-project",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1314,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:36.070Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "httpbin-bearer",
+                          "contentType": "application/json",
+                          "body": "ewogICJzdGF0dXMiOiAyMDAsCiAgImF1dGhlbnRpY2F0ZWQiOiB0cnVlLAogICJ0b2tlbk1hdGNoIjogdHJ1ZQp9"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0d61c3ca0ac3096cb535-4afcc290d83a2520e0ce",
+              "file": "auth-chain.spec.ts",
+              "line": 47,
+              "column": 7
+            },
+            {
+              "title": "GET /auth/me with no token returns 401",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "dummyjson-project",
+                  "projectName": "dummyjson-project",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 262,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:36.959Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "no-token-401",
+                          "contentType": "application/json",
+                          "body": "ewogICJzdGF0dXMiOiA0MDEsCiAgImV4cGVjdGVkIjogNDAxLAogICJwYXNzZWQiOiB0cnVlCn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0d61c3ca0ac3096cb535-c43a1fd54e8d3a125e68",
+              "file": "auth-chain.spec.ts",
+              "line": 70,
+              "column": 7
+            },
+            {
+              "title": "GET /auth/me with tampered token returns 401",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "dummyjson-project",
+                  "projectName": "dummyjson-project",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 541,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m401\u001b[39m\nReceived: \u001b[31m500\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m401\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n    at D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\auth-chain.spec.ts:90:31",
+                        "location": {
+                          "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\auth-chain.spec.ts",
+                          "column": 31,
+                          "line": 90
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 88 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 89 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 90 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m401\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 91 |\u001b[39m\n \u001b[90m 92 |\u001b[39m     \u001b[36mawait\u001b[39m testInfo\u001b[33m.\u001b[39mattach(\u001b[32m'tampered-token-401'\u001b[39m\u001b[33m,\u001b[39m {\n \u001b[90m 93 |\u001b[39m       body\u001b[33m:\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify({ status\u001b[33m:\u001b[39m response\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m expected\u001b[33m:\u001b[39m \u001b[35m401\u001b[39m\u001b[33m,\u001b[39m passed\u001b[33m:\u001b[39m response\u001b[33m.\u001b[39mstatus() \u001b[33m===\u001b[39m \u001b[35m401\u001b[39m }\u001b[33m,\u001b[39m \u001b[36mnull\u001b[39m\u001b[33m,\u001b[39m \u001b[35m2\u001b[39m)\u001b[33m,\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\auth-chain.spec.ts",
+                            "column": 31,
+                            "line": 90
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m401\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n\n\u001b[0m \u001b[90m 88 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 89 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 90 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m401\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 91 |\u001b[39m\n \u001b[90m 92 |\u001b[39m     \u001b[36mawait\u001b[39m testInfo\u001b[33m.\u001b[39mattach(\u001b[32m'tampered-token-401'\u001b[39m\u001b[33m,\u001b[39m {\n \u001b[90m 93 |\u001b[39m       body\u001b[33m:\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify({ status\u001b[33m:\u001b[39m response\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m expected\u001b[33m:\u001b[39m \u001b[35m401\u001b[39m\u001b[33m,\u001b[39m passed\u001b[33m:\u001b[39m response\u001b[33m.\u001b[39mstatus() \u001b[33m===\u001b[39m \u001b[35m401\u001b[39m }\u001b[33m,\u001b[39m \u001b[36mnull\u001b[39m\u001b[33m,\u001b[39m \u001b[35m2\u001b[39m)\u001b[33m,\u001b[39m\u001b[0m\n\u001b[2m    at D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\auth-chain.spec.ts:90:31\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:37.245Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\test-results\\auth-chain-Auth-Chain-Test-b08f0--tampered-token-returns-401-dummyjson-project\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\auth-chain.spec.ts",
+                        "column": 31,
+                        "line": 90
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "0d61c3ca0ac3096cb535-cb0c6205ebeda39a10b9",
+              "file": "auth-chain.spec.ts",
+              "line": 82,
+              "column": 7
+            },
+            {
+              "title": "GET /auth/me with FakeStore token on DummyJSON returns 401",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "dummyjson-project",
+                  "projectName": "dummyjson-project",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 972,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m201\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n    at Object.fakeToken (D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\fixtures\\auth.fixture.ts:39:31)",
+                        "location": {
+                          "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\fixtures\\auth.fixture.ts",
+                          "column": 31,
+                          "line": 39
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\fixtures\\auth.fixture.ts:39\n\n\u001b[0m \u001b[90m 37 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 39 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m200\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 40 |\u001b[39m     \u001b[36mconst\u001b[39m body \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 41 |\u001b[39m     expect(body\u001b[33m.\u001b[39mtoken)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\fixtures\\auth.fixture.ts",
+                            "column": 31,
+                            "line": 39
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n\n\u001b[90m   at \u001b[39m..\\fixtures\\auth.fixture.ts:39\n\n\u001b[0m \u001b[90m 37 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 39 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m200\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 40 |\u001b[39m     \u001b[36mconst\u001b[39m body \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 41 |\u001b[39m     expect(body\u001b[33m.\u001b[39mtoken)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m\u001b[0m\n\u001b[2m    at Object.fakeToken (D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\fixtures\\auth.fixture.ts:39:31)\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:37.400Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\test-results\\auth-chain-Auth-Chain-Test-db00f-en-on-DummyJSON-returns-401-dummyjson-project\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\fixtures\\auth.fixture.ts",
+                        "column": 31,
+                        "line": 39
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "0d61c3ca0ac3096cb535-a026b45887a2e2e83bee",
+              "file": "auth-chain.spec.ts",
+              "line": 99,
+              "column": 7
+            },
+            {
+              "title": "Token refresh produces different token",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "dummyjson-project",
+                  "projectName": "dummyjson-project",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 921,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:38.598Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "token-refresh",
+                          "contentType": "application/json",
+                          "body": "ewogICJzdGF0dXMiOiAyMDAsCiAgInRva2Vuc0FyZURpZmZlcmVudCI6IHRydWUKfQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0d61c3ca0ac3096cb535-7edcd3b1490929c5dbe9",
+              "file": "auth-chain.spec.ts",
+              "line": 119,
+              "column": 7
+            },
+            {
+              "title": "HTTPBin headers confirms Authorization header sent",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "dummyjson-project",
+                  "projectName": "dummyjson-project",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3057,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:39.271Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "httpbin-headers",
+                          "contentType": "application/json",
+                          "body": "ewogICJzdGF0dXMiOiAyMDAsCiAgImF1dGhIZWFkZXIiOiAiQmVhcmVyIGV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpwWkNJNk1Td2lkWE5sY201aGJXVWlPaUpsYldsc2VYTWlMQ0psYldGcGJDSTZJbVZ0YVd4NUxtcHZhRzV6YjI1QWVDNWtkVzF0ZVdwemIyNHVZMjl0SWl3aVptbHljM1JPWVcxbElqb2lSVzFwYkhraUxDSnNZWE4wVG1GdFpTSTZJa3B2YUc1emIyNGlMQ0puWlc1a1pYSWlPaUptWlcxaGJHVWlMQ0pwYldGblpTSTZJbWgwZEhCek9pOHZaSFZ0YlhscWMyOXVMbU52YlM5cFkyOXVMMlZ0YVd4NWN5OHhNamdpTENKcFlYUWlPakUzTnpreE9UY3dPREFzSW1WNGNDSTZNVGMzT1RJd01EWTRNSDAub3NfLVlOZkpaei1mTXUtd09UNjE3NFBQdTlmLUpjbF85ZE03VDdWbVU3USIsCiAgInN0YXJ0c1dpdGhCZWFyZXIiOiB0cnVlCn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0d61c3ca0ac3096cb535-9420eb2999a978a8b283",
+              "file": "auth-chain.spec.ts",
+              "line": 150,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "data-brutal.spec.ts",
+      "file": "data-brutal.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Data Brutal Tests — data-project",
+          "file": "data-brutal.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Product ID 1: price > 0 and title length > 0",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 113,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:40.261Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "product-1",
+                          "contentType": "application/json",
+                          "body": "ewogICJpZCI6IDEsCiAgInRpdGxlIjogIkVzc2VuY2UgTWFzY2FyYSBMYXNoIFByaW5jZXNzIiwKICAicHJpY2UiOiA5Ljk5LAogICJyYXRpbmciOiAyLjU2LAogICJzdGF0dXMiOiAyMDAKfQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-6acef4cbb2a5e363e64a",
+              "file": "data-brutal.spec.ts",
+              "line": 9,
+              "column": 9
+            },
+            {
+              "title": "Product ID 5: price > 0 and title length > 0",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 253,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:40.420Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "product-5",
+                          "contentType": "application/json",
+                          "body": "ewogICJpZCI6IDUsCiAgInRpdGxlIjogIlJlZCBOYWlsIFBvbGlzaCIsCiAgInByaWNlIjogOC45OSwKICAicmF0aW5nIjogNC4zMiwKICAic3RhdHVzIjogMjAwCn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-2fed52ecec669b91dd89",
+              "file": "data-brutal.spec.ts",
+              "line": 9,
+              "column": 9
+            },
+            {
+              "title": "Product ID 10: price > 0 and title length > 0",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 260,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:40.689Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "product-10",
+                          "contentType": "application/json",
+                          "body": "ewogICJpZCI6IDEwLAogICJ0aXRsZSI6ICJHdWNjaSBCbG9vbSBFYXUgZGUiLAogICJwcmljZSI6IDc5Ljk5LAogICJyYXRpbmciOiAyLjc0LAogICJzdGF0dXMiOiAyMDAKfQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-3387fd3f5ef0e2ff739a",
+              "file": "data-brutal.spec.ts",
+              "line": 9,
+              "column": 9
+            },
+            {
+              "title": "Product ID 50: price > 0 and title length > 0",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 254,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:40.964Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "product-50",
+                          "contentType": "application/json",
+                          "body": "ewogICJpZCI6IDUwLAogICJ0aXRsZSI6ICJCbGFjayBXaGlzayIsCiAgInByaWNlIjogOS45OSwKICAicmF0aW5nIjogMy45LAogICJzdGF0dXMiOiAyMDAKfQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-fb8d5c22110ef8e4f10b",
+              "file": "data-brutal.spec.ts",
+              "line": 9,
+              "column": 9
+            },
+            {
+              "title": "Product ID 100: price > 0 and title length > 0",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 268,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:41.235Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "product-100",
+                          "contentType": "application/json",
+                          "body": "ewogICJpZCI6IDEwMCwKICAidGl0bGUiOiAiQXBwbGUgQWlycG9kcyIsCiAgInByaWNlIjogMTI5Ljk5LAogICJyYXRpbmciOiA0LjE1LAogICJzdGF0dXMiOiAyMDAKfQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-a2a59535e983f4b1db6d",
+              "file": "data-brutal.spec.ts",
+              "line": 9,
+              "column": 9
+            },
+            {
+              "title": "Product ID 150: price > 0 and title length > 0",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 281,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:41.518Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "product-150",
+                          "contentType": "application/json",
+                          "body": "ewogICJpZCI6IDE1MCwKICAidGl0bGUiOiAiTWV0YWwgQmFzZWJhbGwgQmF0IiwKICAicHJpY2UiOiAyOS45OSwKICAicmF0aW5nIjogNC42NiwKICAic3RhdHVzIjogMjAwCn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-6c35c348a3c497e03aed",
+              "file": "data-brutal.spec.ts",
+              "line": 9,
+              "column": 9
+            },
+            {
+              "title": "Product ID 194: price > 0 and title length > 0",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 258,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:41.829Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "product-194",
+                          "contentType": "application/json",
+                          "body": "ewogICJpZCI6IDE5NCwKICAidGl0bGUiOiAiV29tZW4ncyBXcmlzdCBXYXRjaCIsCiAgInByaWNlIjogMTI5Ljk5LAogICJyYXRpbmciOiAzLjUyLAogICJzdGF0dXMiOiAyMDAKfQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-46c5fc2962e9af686e6e",
+              "file": "data-brutal.spec.ts",
+              "line": 9,
+              "column": 9
+            },
+            {
+              "title": "Login scenario: user=\"emilys\" expects status 200",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 300,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:42.108Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "login-emilys-200",
+                          "contentType": "application/json",
+                          "body": "ewogICJ1c2VybmFtZSI6ICJlbWlseXMiLAogICJleHBlY3RlZFN0YXR1cyI6IDIwMCwKICAiYWN0dWFsU3RhdHVzIjogMjAwLAogICJwYXNzZWQiOiB0cnVlCn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-b9d9c6b354971e204851",
+              "file": "data-brutal.spec.ts",
+              "line": 44,
+              "column": 9
+            },
+            {
+              "title": "Login scenario: user=\"emilys\" expects status 400",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 355,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:43.159Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "login-emilys-400",
+                          "contentType": "application/json",
+                          "body": "ewogICJ1c2VybmFtZSI6ICJlbWlseXMiLAogICJleHBlY3RlZFN0YXR1cyI6IDQwMCwKICAiYWN0dWFsU3RhdHVzIjogNDAwLAogICJwYXNzZWQiOiB0cnVlCn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-9bedc5a69c9da7eda6e0",
+              "file": "data-brutal.spec.ts",
+              "line": 44,
+              "column": 9
+            },
+            {
+              "title": "Login scenario: user=\"nonexistent\" expects status 400",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 289,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:42.444Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "login-nonexistent-400",
+                          "contentType": "application/json",
+                          "body": "ewogICJ1c2VybmFtZSI6ICJub25leGlzdGVudCIsCiAgImV4cGVjdGVkU3RhdHVzIjogNDAwLAogICJhY3R1YWxTdGF0dXMiOiA0MDAsCiAgInBhc3NlZCI6IHRydWUKfQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-7dab67f9406d3f6e5382",
+              "file": "data-brutal.spec.ts",
+              "line": 44,
+              "column": 9
+            },
+            {
+              "title": "Login scenario: user=\"\" expects status 400",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 255,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:42.751Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "login-empty-400",
+                          "contentType": "application/json",
+                          "body": "ewogICJ1c2VybmFtZSI6ICIiLAogICJleHBlY3RlZFN0YXR1cyI6IDQwMCwKICAiYWN0dWFsU3RhdHVzIjogNDAwLAogICJwYXNzZWQiOiB0cnVlCn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-f444a4bdfae32080cd59",
+              "file": "data-brutal.spec.ts",
+              "line": 44,
+              "column": 9
+            },
+            {
+              "title": "Country germany has capital Berlin",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 675,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:43.041Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "country-germany",
+                          "contentType": "application/json",
+                          "body": "ewogICJjb3VudHJ5IjogImdlcm1hbnkiLAogICJleHBlY3RlZENhcGl0YWwiOiAiQmVybGluIiwKICAiYWN0dWFsQ2FwaXRhbCI6ICJCZXJsaW4iLAogICJwYXNzZWQiOiB0cnVlCn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-7dde1036c74f50eaaa68",
+              "file": "data-brutal.spec.ts",
+              "line": 78,
+              "column": 9
+            },
+            {
+              "title": "Country france has capital Paris",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 623,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:43.562Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "country-france",
+                          "contentType": "application/json",
+                          "body": "ewogICJjb3VudHJ5IjogImZyYW5jZSIsCiAgImV4cGVjdGVkQ2FwaXRhbCI6ICJQYXJpcyIsCiAgImFjdHVhbENhcGl0YWwiOiAiUGFyaXMiLAogICJwYXNzZWQiOiB0cnVlCn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-71f3e3eb118ceba9f280",
+              "file": "data-brutal.spec.ts",
+              "line": 78,
+              "column": 9
+            },
+            {
+              "title": "Country japan has capital Tokyo",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 216,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:43.757Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "country-japan",
+                          "contentType": "application/json",
+                          "body": "ewogICJjb3VudHJ5IjogImphcGFuIiwKICAiZXhwZWN0ZWRDYXBpdGFsIjogIlRva3lvIiwKICAiYWN0dWFsQ2FwaXRhbCI6ICJUb2t5byIsCiAgInBhc3NlZCI6IHRydWUKfQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-c4508997bde362c87ba9",
+              "file": "data-brutal.spec.ts",
+              "line": 78,
+              "column": 9
+            },
+            {
+              "title": "Country australia has capital Canberra",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 208,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:44.002Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "country-australia",
+                          "contentType": "application/json",
+                          "body": "ewogICJjb3VudHJ5IjogImF1c3RyYWxpYSIsCiAgImV4cGVjdGVkQ2FwaXRhbCI6ICJDYW5iZXJyYSIsCiAgImFjdHVhbENhcGl0YWwiOiAiQ2FuYmVycmEiLAogICJwYXNzZWQiOiB0cnVlCn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-97a76ab3e2e3af7dfca2",
+              "file": "data-brutal.spec.ts",
+              "line": 78,
+              "column": 9
+            },
+            {
+              "title": "Country brazil has capital Brasília",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 211,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:44.204Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "country-brazil",
+                          "contentType": "application/json",
+                          "body": "ewogICJjb3VudHJ5IjogImJyYXppbCIsCiAgImV4cGVjdGVkQ2FwaXRhbCI6ICJCcmFzw61saWEiLAogICJhY3R1YWxDYXBpdGFsIjogIkJyYXPDrWxpYSIsCiAgInBhc3NlZCI6IHRydWUKfQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-6e3311d713d7e1ff6fa7",
+              "file": "data-brutal.spec.ts",
+              "line": 78,
+              "column": 9
+            },
+            {
+              "title": "194 products: full statistical validation",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 654,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:44.228Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "194-products-stats",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0b3RhbFByb2R1Y3RzIjogMTk0LAogICJhbGxQcmljZXNQb3NpdGl2ZSI6IHRydWUsCiAgInVuaXF1ZUlkQ291bnQiOiAxOTQsCiAgInVuaXF1ZUNhdGVnb3J5Q291bnQiOiAyNCwKICAiY2F0ZWdvcmllcyI6IFsKICAgICJiZWF1dHkiLAogICAgImZyYWdyYW5jZXMiLAogICAgImZ1cm5pdHVyZSIsCiAgICAiZ3JvY2VyaWVzIiwKICAgICJob21lLWRlY29yYXRpb24iLAogICAgImtpdGNoZW4tYWNjZXNzb3JpZXMiLAogICAgImxhcHRvcHMiLAogICAgIm1lbnMtc2hpcnRzIiwKICAgICJtZW5zLXNob2VzIiwKICAgICJtZW5zLXdhdGNoZXMiLAogICAgIm1vYmlsZS1hY2Nlc3NvcmllcyIsCiAgICAibW90b3JjeWNsZSIsCiAgICAic2tpbi1jYXJlIiwKICAgICJzbWFydHBob25lcyIsCiAgICAic3BvcnRzLWFjY2Vzc29yaWVzIiwKICAgICJzdW5nbGFzc2VzIiwKICAgICJ0YWJsZXRzIiwKICAgICJ0b3BzIiwKICAgICJ2ZWhpY2xlIiwKICAgICJ3b21lbnMtYmFncyIsCiAgICAid29tZW5zLWRyZXNzZXMiLAogICAgIndvbWVucy1qZXdlbGxlcnkiLAogICAgIndvbWVucy1zaG9lcyIsCiAgICAid29tZW5zLXdhdGNoZXMiCiAgXQp9"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-1f762a13b872ef8197bb",
+              "file": "data-brutal.spec.ts",
+              "line": 105,
+              "column": 7
+            },
+            {
+              "title": "208 users: email uniqueness",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "data-project",
+                  "projectName": "data-project",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 964,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:44.436Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "208-users-emails",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0b3RhbFVzZXJzIjogMjA4LAogICJ1bmlxdWVFbWFpbENvdW50IjogMjA4LAogICJhbGxFbWFpbHNWYWxpZCI6IHRydWUKfQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9c096092e1358fffe77b-eca20f7db3a37321c7fd",
+              "file": "data-brutal.spec.ts",
+              "line": 152,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "multi-api-chain.spec.ts",
+      "file": "multi-api-chain.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "4-API Chain",
+          "file": "multi-api-chain.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "4-API aggregation chain — all data flows in one function",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chain-project",
+                  "projectName": "chain-project",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 1154,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m201\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n    at D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\multi-api-chain.spec.ts:55:40",
+                        "location": {
+                          "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\multi-api-chain.spec.ts",
+                          "column": 40,
+                          "line": 55
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 53 |\u001b[39m       headers\u001b[33m:\u001b[39m { \u001b[32m'Content-Type'\u001b[39m\u001b[33m:\u001b[39m \u001b[32m'application/json'\u001b[39m }\u001b[33m,\u001b[39m\n \u001b[90m 54 |\u001b[39m     })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 55 |\u001b[39m     expect(fakeLoginResponse\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m200\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 56 |\u001b[39m     \u001b[36mconst\u001b[39m fakeLoginBody \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m fakeLoginResponse\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 57 |\u001b[39m     \u001b[36mlet\u001b[39m fakeToken\u001b[33m:\u001b[39m string \u001b[33m=\u001b[39m fakeLoginBody\u001b[33m.\u001b[39mtoken\u001b[33m;\u001b[39m\n \u001b[90m 58 |\u001b[39m     expect(fakeToken)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\multi-api-chain.spec.ts",
+                            "column": 40,
+                            "line": 55
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n\n\u001b[0m \u001b[90m 53 |\u001b[39m       headers\u001b[33m:\u001b[39m { \u001b[32m'Content-Type'\u001b[39m\u001b[33m:\u001b[39m \u001b[32m'application/json'\u001b[39m }\u001b[33m,\u001b[39m\n \u001b[90m 54 |\u001b[39m     })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 55 |\u001b[39m     expect(fakeLoginResponse\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m200\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 56 |\u001b[39m     \u001b[36mconst\u001b[39m fakeLoginBody \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m fakeLoginResponse\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 57 |\u001b[39m     \u001b[36mlet\u001b[39m fakeToken\u001b[33m:\u001b[39m string \u001b[33m=\u001b[39m fakeLoginBody\u001b[33m.\u001b[39mtoken\u001b[33m;\u001b[39m\n \u001b[90m 58 |\u001b[39m     expect(fakeToken)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\multi-api-chain.spec.ts:55:40\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-19T13:24:45.637Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "step1-dummyjson-login",
+                          "contentType": "application/json",
+                          "body": "ewogICJzdGF0dXMiOiAyMDAsCiAgImRqVXNlcklkIjogMSwKICAidG9rZW5QcmVzZW50IjogdHJ1ZQp9"
+                        },
+                        {
+                          "name": "step2-products",
+                          "contentType": "application/json",
+                          "body": "ewogICJzdGF0dXMiOiAyMDAsCiAgInByZW1pdW1Qcm9kdWN0VGl0bGUiOiAiRXllc2hhZG93IFBhbGV0dGUgd2l0aCBNaXJyb3IiLAogICJwcmVtaXVtUHJpY2UiOiAxOS45OQp9"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\test-results\\multi-api-chain-4-API-Chai-ffad6--data-flows-in-one-function-chain-project\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\API\\API Level 2 Assesment\\playwright-brutal-3\\tests\\specs\\multi-api-chain.spec.ts",
+                        "column": 40,
+                        "line": 55
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "7cd174379217a5da56a3-1173898fa7e70c3e81a6",
+              "file": "multi-api-chain.spec.ts",
+              "line": 4,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-05-19T13:24:34.841Z",
+    "duration": 12043.598,
+    "expected": 24,
+    "skipped": 0,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}
